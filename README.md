@@ -38,7 +38,7 @@ If you have an idea, a product that needs a solid backend, or a codebase that ne
 
 Small, real adventures across Nairobi. Pick a quest, visit the places, and tick off five tasks to make a memory.
 
-[View live →]https://kenya-quest-client.waynekiprotich.workers.dev/)
+[View live →](https://kenya-quest-client.waynekiprotich.workers.dev/)
 
 <br/>
 
