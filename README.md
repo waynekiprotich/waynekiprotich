@@ -34,19 +34,19 @@ If you have an idea, a product that needs a solid backend, or a codebase that ne
 
 <br/>
 
-**[Kenya Quest](https://kenya-quest-client.waynekip123.workers.dev/)**
+**[Kenya Quest](https://kenya-quest-client.waynekiprotich.workers.dev/)**
 
 Small, real adventures across Nairobi. Pick a quest, visit the places, and tick off five tasks to make a memory.
 
-[View live →](https://kenya-quest-client.waynekip123.workers.dev/)
+[View live →]https://kenya-quest-client.waynekiprotich.workers.dev/)
 
 <br/>
 
-**[KCode](https://kcode.waynekip123.workers.dev/)**
+**[KCode](https://kcode.waynekiprotich.workers.dev/)**
 
 A competitive coding platform where developers compete, learn, and level up through weekly coding challenges.
 
-[View live →](https://kcode.waynekip123.workers.dev/)
+[View live →](https://kcode.waynekiprotich.workers.dev//)
 
 <br/>
 
